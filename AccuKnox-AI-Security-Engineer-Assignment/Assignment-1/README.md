@@ -30,7 +30,7 @@ Repository: https://github.com/RishiAnand108/Edubook-Api
 
 The EduBook API documents a POST /users/upload endpoint that accepts a CSV file as multipart/form-data. It reads name and email values and inserts non-empty rows into the users table. The documented table is users(id, name, email).
 
-A robust implementation should use csv.DictReader (or an equivalent CSV parser), validate required columns, normalize email addresses, validate email syntax, and use parameterized SQL statements. The email column should have a UNIQUE constraint if duplicate accounts are not allowed. Use a transaction so the import can be rolled back if a database error occurs, and return a useful summary of inserted, skipped and rejected rows.
+A robust implementation should use csv.DictReader, validate required columns, normalize email addresses, validate email syntax, and use parameterized SQL statements. The email column should have a UNIQUE constraint if duplicate accounts are not allowed. Use a transaction so the import can be rolled back if a database error occurs, and return a useful summary of inserted, skipped and rejected rows.
 
 The current README explicitly describes CSV validation as minimal: it checks the file extension and non-empty name/email fields. It does not claim comprehensive email validation or duplicate protection. Those should be treated as improvements unless confirmed in the source code.
 
@@ -38,18 +38,16 @@ Repository: https://github.com/RishiAnand108/Edubook-Api
 
 ## 4. Link to the most complex Python code
 
-Primary candidate to verify: AirAware – a Python/FastAPI environmental forecasting application with forecast endpoints and an AI question-answering component.
+AirAware – a Python/FastAPI environmental forecasting application with forecast endpoints and an AI question-answering component.
 
-AirAware GitHub repository
+AirAware GitHub repository:-https://github.com/RishiAnand108/AirAware
 
 Why this is a useful code sample: it can demonstrate API route design, request/response handling, model-serving integration, data processing and separation of backend responsibilities. Before submitting, identify the exact Python modules that contain the most substantial logic and confirm that the repository is public and up to date.
-
-Alternative: EduBook API is the directly verifiable assignment-specific example, but it is a smaller demonstration project rather than necessarily the candidate's most complex Python code.
 
 ## 5. Link to the most complex database code
 
 Recommended project to evaluate: CardioRhythm-AI / CardioEdge, described by the candidate as using FastAPI, PostgreSQL, MLflow and Docker. Use this only if the repository contains substantial database models, relationships, migrations or repository/service-layer code.
 
-GitHub - RishiAnand108/CardioRhythm-AI · GitHub.
+GitHub - [RishiAnand108/CardioRhythm-AI · GitHub.](https://github.com/RishiAnand108/CardioRhythm-AI)
 
-Database code to point the reviewer toward: model definitions, database/session configuration, CRUD or repository functions, migrations, and any non-trivial queries. Do not share confidential employer or internship code.
+
